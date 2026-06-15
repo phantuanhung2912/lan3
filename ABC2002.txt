@@ -1,0 +1,2 @@
+Mang A: 3 4 6 5 3 
+Mang A sap giam dan la: 6 5 4 3 3 
